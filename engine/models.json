@@ -1,0 +1,9 @@
+[
+ {"slug": "claude",   "label": "Claude Fable 5.2", "id": "anthropic/claude-fable-5.2",        "in": 8.00, "out": 40.00, "color": "#D97757"},
+ {"slug": "gpt",      "label": "GPT-6.3 Astra",    "id": "openai/gpt-6.3-astra",              "in": 8.00, "out": 40.00, "color": "#10A37F"},
+ {"slug": "gemini",   "label": "Gemini 4 Neon",    "id": "google/gemini-4-neon",              "in": 3.00, "out": 15.00, "color": "#4285F4"},
+ {"slug": "grok",     "label": "Grok 4.7",         "id": "x-ai/grok-4.7",                     "in": 2.00, "out": 6.00,  "color": "#E5E5E5"},
+ {"slug": "qwen",     "label": "Qwen4 Max",        "id": "qwen/qwen4-max",                    "in": 1.42, "out": 4.27,  "color": "#7C5CFF"},
+ {"slug": "kimi",     "label": "Kimi K3.1 Pro",    "id": "moonshotai/kimi-k3.1-pro",          "in": 0.25, "out": 8.10,  "color": "#F5C518"},
+ {"slug": "deepseek", "label": "DeepSeek V4.1",    "id": "deepseek/deepseek-v4.1-flash-1017", "in": 0.30, "out": 1.20,  "color": "#4D6BFE"}
+]

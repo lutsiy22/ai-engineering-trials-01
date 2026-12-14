@@ -1,0 +1,221 @@
+{
+ "round": 0,
+ "models": {
+  "claude": {
+   "label": "Claude Fable 5.2",
+   "name": "b_braced",
+   "score": 10,
+   "runs": [
+    9,
+    10,
+    10
+   ],
+   "median_phase": 1,
+   "fail_level": 11,
+   "fail_t": 61.18,
+   "length_m": 30.1,
+   "members": 48,
+   "first_breaks": [
+    {
+     "t": 60.6,
+     "level": 11,
+     "node": 4,
+     "xyz": [
+      -0.3,
+      -0.3,
+      0.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 60.6,
+     "level": 11,
+     "node": 5,
+     "xyz": [
+      0.3,
+      -0.3,
+      0.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 60.6,
+     "level": 11,
+     "node": 7,
+     "xyz": [
+      -0.3,
+      0.3,
+      0.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 61.2,
+     "level": 11,
+     "node": 8,
+     "xyz": [
+      -0.3,
+      -0.3,
+      1.0
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 61.2,
+     "level": 11,
+     "node": 9,
+     "xyz": [
+      0.3,
+      -0.3,
+      1.0
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 61.3,
+     "level": 11,
+     "node": 13,
+     "xyz": [
+      0.3,
+      -0.3,
+      1.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 61.3,
+     "level": 11,
+     "node": 14,
+     "xyz": [
+      0.3,
+      0.3,
+      1.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 61.4,
+     "level": 11,
+     "node": 6,
+     "xyz": [
+      0.3,
+      0.3,
+      0.5
+     ],
+     "roof_joint": false
+    }
+   ],
+   "sway": "L1 0.1, L2 0.1, L3 0.2, L4 0.3, L5 0.3, L6 0.4, L7 0.5, L8 0.5, L9 0.6, L10 0.6, L11 88.2"
+  },
+  "gpt": {
+   "label": "GPT-6.3 Astra",
+   "name": "a_unbraced",
+   "score": 2,
+   "runs": [
+    2,
+    2,
+    2
+   ],
+   "median_phase": 1,
+   "fail_level": 3,
+   "fail_t": 13.78,
+   "length_m": 17.6,
+   "members": 32,
+   "first_breaks": [
+    {
+     "t": 13.8,
+     "level": 3,
+     "node": 7,
+     "xyz": [
+      -0.3,
+      0.3,
+      0.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 13.9,
+     "level": 3,
+     "node": 4,
+     "xyz": [
+      -0.3,
+      -0.3,
+      0.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 13.9,
+     "level": 3,
+     "node": 9,
+     "xyz": [
+      0.3,
+      -0.3,
+      1.0
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 14.0,
+     "level": 3,
+     "node": 8,
+     "xyz": [
+      -0.3,
+      -0.3,
+      1.0
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 14.1,
+     "level": 3,
+     "node": 11,
+     "xyz": [
+      -0.3,
+      0.3,
+      1.0
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 14.1,
+     "level": 3,
+     "node": 12,
+     "xyz": [
+      -0.3,
+      -0.3,
+      1.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 14.1,
+     "level": 3,
+     "node": 15,
+     "xyz": [
+      -0.3,
+      0.3,
+      1.5
+     ],
+     "roof_joint": false
+    },
+    {
+     "t": 14.2,
+     "level": 3,
+     "node": 13,
+     "xyz": [
+      0.3,
+      -0.3,
+      1.5
+     ],
+     "roof_joint": false
+    }
+   ],
+   "sway": "L1 0.1, L2 0.1, L3 922.5"
+  }
+ },
+ "ranking": [
+  "claude",
+  "gpt"
+ ]
+}
