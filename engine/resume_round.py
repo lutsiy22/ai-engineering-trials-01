@@ -22,6 +22,10 @@ def call_retry(m, messages, tag):
         except urllib.error.HTTPError as e:
             if e.code != 429 and e.code < 500 or wait is None: raise
             print(f'  {m["label"]}: HTTP {e.code}, повтор через {wait} с', flush=True); time.sleep(wait)
+        except (json.JSONDecodeError, ConnectionError, TimeoutError, urllib.error.URLError) as e:
+            # оборванный ответ: OpenRouter такой запрос не тарифицирует (проверено по /api/v1/key)
+            if wait is None: raise
+            print(f'  {m["label"]}: оборванный ответ ({type(e).__name__}), повтор через {wait} с', flush=True); time.sleep(wait)
 
 
 rr.call = call_retry
