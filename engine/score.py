@@ -47,7 +47,7 @@ def main(rnd):
     os.makedirs(os.path.join(HERE, 'results'), exist_ok=True)
     json.dump(res, open(os.path.join(HERE, 'results', f'round{rnd}.json'), 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
     for s in res['ranking']:
-        m = res['models'][s]; print(f"{m['label']:18s} {m['score']:2d}/15  прогоны {m['runs']}  {m['length_m']} м")
+        m = res['models'][s]; print(f"{m['label']:18s} {m['score']:2d}/30  прогоны {m['runs']}  {m['length_m']} м")
 
 
 if __name__ == '__main__':

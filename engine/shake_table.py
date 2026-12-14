@@ -19,7 +19,7 @@ P = dict(
     thr=float(os.environ.get('THR', 0.15)),     # порог разрыва узла на растяжение/сдвиг (импульс за подшаг)
     thr_m=float(os.environ.get('THRM', 0.01)), # порог потери жёсткости узла на изгиб
     freq=2.0, level_s=6.0, ramp_s=0.5,
-    pga=[round(0.1 * k, 2) for k in range(1, 16)],   # Level 1..15 = 0.1..1.5 g
+    pga=[round(0.1 * k, 2) for k in range(1, 31)],   # Level 1..30 = 0.1..3.0 g (до 12.12 было 15 ступеней, см. фиксацию)
     phase=[0.0, 2 * math.pi / 3, 4 * math.pi / 3][int(os.environ.get('PHASE', 0))],  # 3 прогона, медиана
     tail_s=3.0,                                       # после падения досчитываем 3 с и останавливаемся
     gap=1.6,
@@ -98,9 +98,11 @@ def build_table(width):
 def table_x(t):
     """Смещение стола (м) в момент t. Ступень k: синус freq Гц с амплитудой из PGA, плавный разгон."""
     k = int(t // P['level_s'])
-    if k >= len(P['pga']): return 0.0, None
-    tl = t - k * P['level_s']
     w = 2 * math.pi * P['freq']
+    if k >= len(P['pga']):                       # после последней ступени — плавное затухание за 1 с, без рывка
+        u = min(1.0, (t - len(P['pga']) * P['level_s']) / 1.0); u = u * u * (3 - 2 * u)
+        return P['pga'][-1] * G / w**2 * (1 - u) * math.sin(w * t + P['phase']), None
+    tl = t - k * P['level_s']
     a_prev = P['pga'][k - 1] * G / w**2 if k > 0 else 0.0
     a_now = P['pga'][k] * G / w**2
     u = min(1.0, tl / P['ramp_s']); u = u * u * (3 - 2 * u)
@@ -199,7 +201,7 @@ def main():
             for k, (i, a, b, pa, pb) in enumerate(T['joints']):
                 if ((a.matrix_world @ pa) - (b.matrix_world @ pb)).length > 0.02:
                     nb += 1
-                    if i not in seen[T['name']]:           # один раз на узел
+                    if lvl is not None and i not in seen[T['name']]:   # один раз на узел; после конца тряски не пишем
                         seen[T['name']].add(i)
                         if len(L['first_breaks']) < 8:
                             L['first_breaks'].append(dict(t=round(t, 1), level=(lvl + 1) if lvl is not None else None,

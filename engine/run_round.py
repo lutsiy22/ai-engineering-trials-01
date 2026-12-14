@@ -51,8 +51,8 @@ def prompt_for(rnd, m):
     t = open(os.path.join(HERE, 'prompt_round2.md'), encoding='utf-8').read()
     breaks = '\n'.join(f"  - t={b['t']} s, Level {b['level']}, node {b['node']} at {b['xyz']}"
                        + (' (roof joint)' if b['roof_joint'] else '') for b in me['first_breaks']) or '  - none'
-    fail = (f"The roof dropped at Level {me['fail_level']} ({me['fail_level'] / 10:.1f} g)." if me['score'] < 15
-            else 'It survived all 15 levels.')
+    fail = (f"The roof dropped at Level {me['fail_level']} ({me['fail_level'] / 10:.1f} g)." if me['score'] < 30
+            else 'It survived all 30 levels.')
     ranking = ', '.join(f"{res['models'][s]['label']} {res['models'][s]['score']}" for s in res['ranking'])
     design = open(os.path.join(HERE, 'designs', 'round1', m['slug'] + '.json'), encoding='utf-8').read()
     return t.format(name=me['name'], score=me['score'], runs=me['runs'], fail_text=fail, sway=me['sway'],
