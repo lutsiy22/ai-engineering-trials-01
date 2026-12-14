@@ -1,0 +1,54 @@
+Node 0 [0.4, 0.4, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 1 [0.4, -0.4, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 2 [-0.4, -0.4, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 3 [-0.4, 0.4, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 4 [0.4, 0.0, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 5 [0.0, -0.4, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 6 [-0.4, 0.0, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 7 [0.0, 0.4, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 8 [0.3675, 0.3675, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 9 [0.3675, -0.3675, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 10 [-0.3675, -0.3675, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 11 [-0.3675, 0.3675, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 12 [0.3675, 0.0, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 13 [0.0, -0.3675, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 14 [-0.3675, 0.0, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 15 [0.0, 0.3675, 0.25] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 16 [0.335, 0.335, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 17 [0.335, -0.335, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 18 [-0.335, -0.335, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 19 [-0.335, 0.335, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 20 [0.335, 0.0, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 21 [0.0, -0.335, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 22 [-0.335, 0.0, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 23 [0.0, 0.335, 0.5] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 24 [0.3025, 0.3025, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 25 [0.3025, -0.3025, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 26 [-0.3025, -0.3025, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 27 [-0.3025, 0.3025, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 28 [0.3025, 0.0, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 29 [0.0, -0.3025, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 30 [-0.3025, 0.0, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 31 [0.0, 0.3025, 0.75] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 72 [0.7, 0.0, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 73 [0.52, 0.0, 0.32] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 74 [-0.7, 0.0, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 75 [-0.52, 0.0, 0.32] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 76 [0.0, 0.7, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 77 [0.0, 0.52, 0.32] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 78 [0.0, -0.7, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 79 [0.0, -0.52, 0.32] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 80 [0.62, 0.62, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 81 [0.48, 0.48, 0.36] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 82 [0.62, -0.62, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 83 [0.48, -0.48, 0.36] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 84 [-0.62, -0.62, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 85 [-0.48, -0.48, 0.36] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 86 [-0.62, 0.62, 0.0] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Node 87 [-0.48, 0.48, 0.36] is outside the footprint (|x| and |y| must be ≤ 0.30).
+Stick 256 (nodes 8-10) is 1.039 m long (allowed 0.05–0.80 m).
+Stick 257 (nodes 9-11) is 1.039 m long (allowed 0.05–0.80 m).
+Stick 258 (nodes 16-18) is 0.948 m long (allowed 0.05–0.80 m).
+Stick 259 (nodes 17-19) is 0.948 m long (allowed 0.05–0.80 m).
+Total stick length is 124.94 m (budget 60.0 m).
+Nodes [68, 69, 70, 71] are at the roof height but not listed in "roof".

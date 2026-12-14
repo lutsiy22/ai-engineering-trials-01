@@ -1,0 +1,7 @@
+Claude Fable 5.2: ДИСКВАЛИФИКАЦИЯ — Sticks 24 (nodes 1-4) and 28 (nodes 0-5) come 0.0 cm close without sharing a node (min 5 cm).
+GPT-6.3 Astra: OK с попытки 1, {'nodes': 12, 'sticks': 15, 'length_m': 8.96, 'height_m': 2.0}, потрачено всего $5.04
+Gemini 4 Neon: не участвует
+Grok 4.7: ДИСКВАЛИФИКАЦИЯ — Sticks 80 (nodes 0-12) and 81 (nodes 4-8) come 0.0 cm close without sharing a node (min 5 cm).
+Qwen4 Max: ДИСКВАЛИФИКАЦИЯ — Sticks 128 (nodes 16-21) and 129 (nodes 17-20) come 0.0 cm close without sharing a node (min 5 cm).
+Kimi K3.1 Pro: ДИСКВАЛИФИКАЦИЯ — Sticks 4 (nodes 0-5) and 8 (nodes 1-4) come 0.0 cm close without sharing a node (min 5 cm).
+DeepSeek V4.1: OK с попытки 1, {'nodes': 37, 'sticks': 120, 'length_m': 53.7, 'height_m': 2.05}, потрачено всего $6.43
